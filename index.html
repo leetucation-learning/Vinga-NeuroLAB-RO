@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NeuroLab · Construim un neuron cu creionul 3D</title>
+<meta name="description" content="Curs online pentru elevi: cinci echipe construiesc cu creioanele 3D un neuron uriaș. Laboratorul Viitorului la Vinga (Liceul Tehnologic Vinga și Asociația Tehnoarte).">
+<meta name="theme-color" content="#5B21B6">
+<meta property="og:title" content="NeuroLab · Construim un neuron cu creionul 3D">
+<meta property="og:description" content="Descoperă neuronul, alege-ți echipa și construiește. Un curs scurt, pentru telefon și PC.">
+<meta property="og:image" content="media/brand/cover_og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="media/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="start">
+<a class="skip" href="#main">Sari la conținut</a>
+<header class="top" id="top">
+  <button type="button" class="ib" id="btnMenu" aria-label="Cuprins" aria-expanded="false" aria-haspopup="dialog"></button>
+  <div class="top-mid"><div class="top-step" id="topStep">NeuroLab</div><div class="top-prog" id="topProg" aria-hidden="true"></div></div>
+  <div class="top-count" id="topCount"></div>
+</header>
+<main id="main" tabindex="-1"><div id="screen" aria-live="off"></div></main>
+<div class="cc" id="cc" hidden></div>
+<nav class="bar" id="bar" aria-label="Navigare">
+  <div class="bar-in">
+    <button type="button" id="btnPrev" class="nb"></button>
+    <button type="button" id="btnPlay" class="nb"></button>
+    <button type="button" id="btnCC" class="nb" aria-pressed="false" aria-label="Subtitrare"></button>
+    <button type="button" id="btnText" class="nb" aria-label="Text: narațiunea scrisă"></button>
+    <button type="button" id="btnNext" class="nb next"></button>
+  </div>
+</nav>
+<div id="printArea" aria-hidden="true"></div>
+<audio id="vo" preload="none" playsinline></audio>
+<noscript><p style="padding:1rem">Cursul are nevoie de JavaScript ca să funcționeze.</p></noscript>
+<script>window.NEURO_HIDE_GROUP = false; /* true = ascunde fotografia de grup cu elevii (de exemplu pe un site public) */</script>
+<script src="js/data.js"></script>
+<script src="js/scorm.js"></script>
+<script src="js/docx.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
